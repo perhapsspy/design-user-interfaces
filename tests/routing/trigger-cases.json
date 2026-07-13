@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "new-landing-page",
+      "skill": "design-user-interfaces",
+      "prompt": "새 개발자 도구의 랜딩 페이지를 디자인하고 구현해줘.",
+      "expected": "select",
+      "rationale": "콘텐츠 구조와 시각 방향이 열려 있는 새 화면 생성이다."
+    },
+    {
+      "id": "dashboard-design-build",
+      "skill": "design-user-interfaces",
+      "prompt": "Design and build a dashboard for a team that monitors failed deployments.",
+      "expected": "select",
+      "rationale": "핵심 과업, 데이터 표현, 상태와 레이아웃을 함께 결정해야 한다."
+    },
+    {
+      "id": "mobile-onboarding-flow",
+      "skill": "design-user-interfaces",
+      "prompt": "모바일 앱의 첫 실행과 권한 요청 흐름을 새로 만들어줘.",
+      "expected": "select",
+      "rationale": "여러 화면과 상태를 포함한 사용자 흐름 설계다."
+    },
+    {
+      "id": "material-interface-redesign",
+      "skill": "design-user-interfaces",
+      "prompt": "이 기존 결제 화면을 정보 구조부터 다시 설계하고 구현해줘.",
+      "expected": "select",
+      "rationale": "국소 수정이 아니라 구조와 표현 책임을 다시 결정하는 큰 재설계다."
+    },
+    {
+      "id": "existing-system-new-screen",
+      "skill": "design-user-interfaces",
+      "prompt": "기존 디자인 시스템으로 새 권한 관리 화면을 만들어줘. token은 확정됐지만 정보 구조와 상태는 열려 있어.",
+      "expected": "select",
+      "rationale": "기존 시각 체계 안에서도 새 화면의 과업, 구조와 상태를 결정해야 한다."
+    },
+    {
+      "id": "locked-copy-open-layout",
+      "skill": "design-user-interfaces",
+      "prompt": "랜딩 페이지 문구와 섹션 순서는 확정됐지만 레이아웃과 시각 방향은 열려 있어. 새로 구현해줘.",
+      "expected": "select",
+      "rationale": "일부 콘텐츠가 확정됐어도 화면 구조와 시각 체계에 실질적인 디자인 판단이 남아 있다."
+    }
+  ]
+}

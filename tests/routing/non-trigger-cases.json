@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "local-padding-change",
+      "skill": "design-user-interfaces",
+      "prompt": "이 버튼의 좌우 padding을 4px 줄여줘.",
+      "expected": "do-not-select",
+      "rationale": "방향이 정해진 국소 스타일 수정이다."
+    },
+    {
+      "id": "settled-spec-implementation",
+      "skill": "design-user-interfaces",
+      "prompt": "승인된 상세 Figma 스펙과 token을 그대로 코드로 옮겨줘.",
+      "expected": "do-not-select",
+      "rationale": "새 디자인 판단이 없는 기계적 구현이다."
+    },
+    {
+      "id": "stale-search-results",
+      "skill": "design-user-interfaces",
+      "prompt": "검색 요청이 역순으로 끝날 때 오래된 결과가 최신 결과를 덮는 버그를 고쳐줘.",
+      "expected": "do-not-select",
+      "rationale": "interactive freshness 문제다."
+    },
+    {
+      "id": "cli-output-design",
+      "skill": "design-user-interfaces",
+      "prompt": "이 CLI 명령의 출력 형식을 읽기 좋게 바꿔줘.",
+      "expected": "do-not-select",
+      "rationale": "화면 기반 사용자 인터페이스 범위가 아니다."
+    },
+    {
+      "id": "service-refactor",
+      "skill": "design-user-interfaces",
+      "prompt": "이 결제 서비스를 primary flow가 읽히도록 리팩터링해줘.",
+      "expected": "do-not-select",
+      "rationale": "일반 코드 구조 작업이다."
+    },
+    {
+      "id": "read-only-interface-review",
+      "skill": "design-user-interfaces",
+      "prompt": "이미 완성된 랜딩 페이지가 AI처럼 보이는지만 리뷰해줘. 코드는 바꾸지 마.",
+      "expected": "do-not-select",
+      "rationale": "새 설계나 큰 재설계가 아닌 읽기 전용 사후 평가다."
+    },
+    {
+      "id": "accessibility-audit-only",
+      "skill": "design-user-interfaces",
+      "prompt": "이미 구현한 대시보드의 접근성만 감사하고 문제 목록을 줘.",
+      "expected": "do-not-select",
+      "rationale": "화면 제작이 아닌 전문적인 읽기 전용 감사다."
+    }
+  ]
+}

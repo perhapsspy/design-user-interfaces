@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design User Interfaces"
+  short_description: "Design complete interfaces from purpose to render"
+  default_prompt: "Use $design-user-interfaces to design and implement this interface from user purpose and real content through relevant states and render verification."
