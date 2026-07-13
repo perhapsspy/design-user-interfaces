@@ -1,6 +1,6 @@
 ---
 name: design-user-interfaces
-description: Design and implement new or substantially redesigned screen-based user interfaces from purpose and real content through information structure, visual system, complete states, and render verification. Use for landing pages, dashboards, web, mobile, or desktop app screens, and major user flows when layout, hierarchy, content, or visual direction is still open. Skip small style edits, mechanical implementation of a settled detailed specification, general code refactoring, read-only interface review, documents, slides, email, CLI work, and standalone graphics.
+description: Create complete, usable interfaces rather than polished mockups for new screens or major redesigns. Use when the user wants a landing page, dashboard, web, mobile, or desktop app screen, or a major flow and still needs decisions about content, hierarchy, layout, responsive behavior, or relevant loading, empty, error, and permission states. Preserve existing brand systems and verify the rendered result. Skip small style edits, mechanical implementation of a settled specification, general code refactoring, read-only interface review, documents, slides, email, CLI work, and standalone graphics.
 ---
 
 # Design User Interfaces

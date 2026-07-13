@@ -15,3 +15,4 @@
 - 2라운드에서 무브랜드 운영 화면과 강한 identity 화면을 생성했다. 운영 화면은 surface contract를 유지했지만 state takeover가 과했고, identity 화면은 운영 metadata·오류 원인을 발명해 중간 리뷰에서 제거했다. 최종 identity 화면은 CDP로 390×844와 320×780을 재렌더해 overflow 수정과 시각 정체성 보존을 확인했다.
 - 3라운드 blind visual review와 16개 routing prompt를 실행했다. 공통 demo harness 누출, capture 무결성, same-state responsive evidence와 무브랜드 미학 편향을 선별 반영했고, 과도한 모든-state/모든-viewport 캡처 요구와 근거 없는 recovery 강제는 채택하지 않았다. 최종 skill validator, 13개 routing fixture JSON, project-context runtime shape와 round2 JavaScript 문법 검사가 통과했다.
 - sibling standalone skill repo와 Project Legibility sync owner를 감사해 root README pair, AGENTS, MIT LICENSE, skill direction, 영문 runtime 정본과 한국어 페어, paired interface-evidence reference를 구성했다. routing fixture 13건을 plugin schema와 맞는 skill-tagged 형태로 정리했고 remote 현재형 주장은 넣지 않았다.
+- 사용자 관점 정정을 반영해 README 요약·사용 상황, skill frontmatter와 UI short description/default prompt를 결과 중심으로 다시 썼다. 한국어 공개 문구는 구현 상태명을 가능한 범위에서 일상적인 표현으로 바꾸고 runtime 제작 절차는 유지했다.

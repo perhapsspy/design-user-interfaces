@@ -43,3 +43,9 @@
 - 영문 runtime 파일을 배포 정본, frontmatter 없는 `*.ko.md`를 한국어 페어로 두고, root 문서·task 기록·routing fixture와 export 대상 `skills/design-user-interfaces/`의 책임을 분리한다.
 - Project Legibility source-lock는 clean main, canonical origin과 pushed HEAD를 요구하므로 local repo-ready와 plugin-ready를 같은 단계로 취급할 수 없다.
 - 이번 단계는 main의 로컬 source repo와 첫 커밋까지만 소유하고 remote 생성·push·source-lock 수정은 후속 승인으로 남긴다.
+
+**2026-07-13**
+- 공개 설명이 사용자가 얻는 결과보다 내부 구현 순서와 검증 절차를 앞세운다는 사용자 정정이 있었다.
+- README와 UI metadata는 완성된 usable interface, 필요한 상태, 기존 brand 보존과 사용 상황을 먼저 설명하고, 실행 절차는 runtime skill 본문만 소유한다.
+- 사용자는 스킬을 고를 때 내부 제작 방식보다 무엇을 부탁할 수 있고 어떤 결과를 받는지 먼저 알아야 하며, routing description은 그 관점에서도 trigger 경계를 유지할 수 있다.
+- README pair, frontmatter description, `agents/openai.yaml`과 skill direction을 outcome-first 문구로 맞춘다.

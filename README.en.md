@@ -4,9 +4,9 @@
 
 ## Summary
 
-`design-user-interfaces` makes an AI decide the user task, real content, information structure, and relevant states before styling a finished screen. It guides new web, mobile, and desktop interfaces or major redesigns through implementation, real rendering, and core interaction checks while preserving the product context.
+`design-user-interfaces` turns a request for a new screen into a complete interface people can actually use, not just a polished mockup. It works out what users need to see and do, then includes the relevant loading, empty, error, permission, and mobile states.
 
-It is not a post-hoc scanner that bans particular colors or styles. It intervenes at the start of production to reduce unexplained defaults, unsupported claims, and testing conveniences that leak into the product design.
+When a brand or design system already exists, the result keeps that identity. When it does not, the product purpose and environment drive the direction. The skill reduces unsupported numbers, empty template cards, and test controls that leak into the product so the result is ready to review and continue building.
 
 ## Quick Start
 
@@ -30,10 +30,10 @@ Use $design-user-interfaces to build a mobile first-run and permission-request f
 
 ## Use When
 
-- A landing page, dashboard, or app screen still has open layout, hierarchy, content, or visual-direction decisions.
-- An existing interface needs a major redesign starting from information structure and user flow.
-- The work must include relevant loading, empty, error, permission, and narrow-screen states rather than only the happy path.
-- A new screen must reuse an existing token and component system while still deciding structure and state behavior.
+- You want to turn a product idea into a real landing page, dashboard, or app screen.
+- An existing interface no longer fits its purpose and needs a new information structure and user flow.
+- You need a result that handles loading, empty, error, permission, and mobile states instead of only the happy path.
+- You want to add a new screen without losing the existing brand or design system.
 
 Do not use it for small style edits, mechanical implementation of a settled detailed specification, read-only interface review, CLI or email work, or standalone graphics.
 
